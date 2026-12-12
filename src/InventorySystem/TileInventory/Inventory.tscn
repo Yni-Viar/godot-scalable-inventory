@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://b873qhix27cmo"]
+[gd_scene format=3 uid="uid://b873qhix27cmo"]
 
 [ext_resource type="Script" uid="uid://dhau6ydwatg13" path="res://InventorySystem/TileInventory/Inventory.gd" id="1_itc8o"]
 [ext_resource type="Script" uid="uid://bsv1w7wjwphea" path="res://InventorySystem/Test.gd" id="2_238v0"]
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=612770199]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Inventory" type="Panel" parent="."]
+[node name="Inventory" type="Panel" parent="." unique_id=1837428778]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -26,7 +26,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_itc8o")
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=1692041135]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.413
@@ -40,7 +40,7 @@ offset_bottom = 155.712
 text = "Create small item"
 script = ExtResource("2_238v0")
 
-[node name="Button2" type="Button" parent="."]
+[node name="Button2" type="Button" parent="." unique_id=1954585092]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.413
@@ -55,7 +55,7 @@ text = "Create large item"
 script = ExtResource("2_238v0")
 item_index = 1
 
-[node name="Button3" type="Button" parent="."]
+[node name="Button3" type="Button" parent="." unique_id=239026693]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.417

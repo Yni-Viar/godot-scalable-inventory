@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://dqd5j5hc2ur27"]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://dqd5j5hc2ur27"]
 
 [ext_resource type="Script" uid="uid://dl2oay33sw2ih" path="res://InventorySystem/Items/Item.gd" id="1_j3j5r"]
 [ext_resource type="Texture2D" uid="uid://byknqauqc6inv" path="res://InventorySystem/Items/Res/pc_slot.png" id="2_j5ukg"]
@@ -10,13 +10,4 @@ id = 1
 name = "Test item 2"
 texture_tiled = ExtResource("3_2tyct")
 texture_slot = ExtResource("2_j5ukg")
-pickable_path = ""
-pickup_sound_path = ""
 size = Vector2i(2, 2)
-one_time_use = false
-usage = 0
-upgrade_rough = Array[int]([])
-upgrade_coarse = Array[int]([])
-upgrade_one_to_one = Array[int]([])
-upgrade_fine = Array[int]([])
-upgrade_very_fine = Array[int]([])
